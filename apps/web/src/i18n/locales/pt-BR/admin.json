@@ -403,6 +403,12 @@
 			"description": "You can still create new agents using the button above."
 		}
 	},
+	"globalTasks": {
+		"header": {
+			"title": "Tarefas Globais",
+			"description": "Pesquise e filtre tarefas em todos os projetos aos quais você tem acesso."
+		}
+	},
 	"settings": {
 		"title": "Configurações do espaço de trabalho",
 		"description": "Opções de marca e de login deste espaço de trabalho.",

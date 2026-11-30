@@ -397,6 +397,10 @@ func (r *fakeTaskRepo) UpdateTaskFields(_ context.Context, t *taskdom.Task, fiel
 			next.SprintID = t.SprintID
 		case taskdom.TaskFieldParentTask:
 			next.ParentTaskID = t.ParentTaskID
+		case taskdom.TaskFieldCommitment:
+			next.CommitmentTaskID = t.CommitmentTaskID
+		case taskdom.TaskFieldHomeProject:
+			next.HomeProjectID = t.HomeProjectID
 		case taskdom.TaskFieldTitle:
 			next.Title = t.Title
 		case taskdom.TaskFieldDescription:

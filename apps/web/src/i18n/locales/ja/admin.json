@@ -403,6 +403,12 @@
 			"description": "You can still create new agents using the button above."
 		}
 	},
+	"globalTasks": {
+		"header": {
+			"title": "グローバルタスク",
+			"description": "アクセス可能なすべてのプロジェクトにわたってタスクを検索・絞り込みます。"
+		}
+	},
 	"settings": {
 		"title": "ワークスペース設定",
 		"description": "このワークスペースのブランディングとサインインのオプションです。",

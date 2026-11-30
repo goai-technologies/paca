@@ -409,6 +409,12 @@
 			"description": "You can still create new agents using the button above."
 		}
 	},
+	"globalTasks": {
+		"header": {
+			"title": "Глобальные задачи",
+			"description": "Ищите и фильтруйте задачи во всех доступных вам проектах."
+		}
+	},
 	"settings": {
 		"title": "Настройки рабочего пространства",
 		"description": "Оформление и способы входа для этого рабочего пространства.",

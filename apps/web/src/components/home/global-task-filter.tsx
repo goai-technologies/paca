@@ -1,9 +1,13 @@
+import { useInfiniteQuery, useQueries, useQuery } from "@tanstack/react-query";
 import {
-	useInfiniteQuery,
-	useQueries,
-	useQuery,
-} from "@tanstack/react-query";
-import { Check, ChevronDown, ChevronsUpDown, Filter, RotateCcw, Search, X } from "lucide-react";
+	Check,
+	ChevronDown,
+	ChevronsUpDown,
+	Filter,
+	RotateCcw,
+	Search,
+	X,
+} from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { useTranslation } from "react-i18next";
 
@@ -349,9 +353,8 @@ function SearchableUserMultiSelect({
 								className="inline-flex max-w-full items-center gap-0.5 rounded-md border border-primary/30 bg-primary/10 px-1.5 py-0.5 text-[11px] font-medium text-primary"
 							>
 								<span className="truncate">{opt.label}</span>
-								<span
-									role="button"
-									tabIndex={-1}
+								<button
+									type="button"
 									aria-label={`Remove ${opt.label}`}
 									className="shrink-0 rounded p-0.5 hover:bg-primary/15"
 									onClick={(e) => {
@@ -359,16 +362,9 @@ function SearchableUserMultiSelect({
 										e.stopPropagation();
 										onChange(selected.filter((id) => id !== opt.id));
 									}}
-									onKeyDown={(e) => {
-										if (e.key === "Enter" || e.key === " ") {
-											e.preventDefault();
-											e.stopPropagation();
-											onChange(selected.filter((id) => id !== opt.id));
-										}
-									}}
 								>
 									<X className="size-2.5" />
-								</span>
+								</button>
 							</span>
 						))
 					) : (
@@ -489,7 +485,8 @@ export function GlobalTaskFilter({
 	applied: boolean;
 }) {
 	const { t } = useTranslation("shared");
-	const [draft, setDraft] = useState<GlobalTaskFilterDraft>(EMPTY_GLOBAL_FILTER);
+	const [draft, setDraft] =
+		useState<GlobalTaskFilterDraft>(EMPTY_GLOBAL_FILTER);
 	/** UI-only: expand/collapse must not remount draft or call onApply. */
 	const [filtersOpen, setFiltersOpen] = useState(false);
 
@@ -576,10 +573,7 @@ export function GlobalTaskFilter({
 			for (const page of pages) {
 				for (const m of page.items) {
 					if (!m.user_id || byUser.has(m.user_id)) continue;
-					byUser.set(
-						m.user_id,
-						m.full_name?.trim() || m.username || m.user_id,
-					);
+					byUser.set(m.user_id, m.full_name?.trim() || m.username || m.user_id);
 				}
 			}
 			return [...byUser.entries()].map(([id, label]) => ({ id, label }));
