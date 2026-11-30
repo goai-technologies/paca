@@ -403,6 +403,12 @@
 			"description": "You can still create new agents using the button above."
 		}
 	},
+	"globalTasks": {
+		"header": {
+			"title": "Công việc toàn cục",
+			"description": "Tìm kiếm và lọc nhiệm vụ trên mọi dự án bạn có quyền truy cập."
+		}
+	},
 	"settings": {
 		"title": "Cài đặt không gian làm việc",
 		"description": "Tùy chọn thương hiệu và đăng nhập cho không gian làm việc này.",

@@ -471,6 +471,10 @@ func (r *fakeTaskRepo) UpdateTaskFields(_ context.Context, t *taskdom.Task, fiel
 			next.SprintID = t.SprintID
 		case taskdom.TaskFieldParentTask:
 			next.ParentTaskID = t.ParentTaskID
+		case taskdom.TaskFieldCommitment:
+			next.CommitmentTaskID = t.CommitmentTaskID
+		case taskdom.TaskFieldHomeProject:
+			next.HomeProjectID = t.HomeProjectID
 		case taskdom.TaskFieldTitle:
 			next.Title = t.Title
 		case taskdom.TaskFieldDescription:
@@ -729,6 +733,14 @@ func (r *fakeTaskRepo) DeleteTaskLink(_ context.Context, _ uuid.UUID) error {
 
 func (r *fakeTaskRepo) ListAssignedTasks(_ context.Context, _ []uuid.UUID, _ int, _ *string) ([]*taskdom.Task, bool, error) {
 	return nil, false, nil
+}
+
+func (r *fakeTaskRepo) ListTasksAcrossProjects(_ context.Context, _ []uuid.UUID, _ taskdom.TaskFilter, _ int, _ taskdom.TaskSort) ([]*taskdom.Task, bool, error) {
+	return nil, false, nil
+}
+
+func (r *fakeTaskRepo) CountTasksAcrossProjects(_ context.Context, _ []uuid.UUID, _ taskdom.TaskFilter) (int64, error) {
+	return 0, nil
 }
 
 func (r *fakeTaskRepo) CountOpenTasksByProjects(_ context.Context, _ []uuid.UUID) (int64, error) {

@@ -403,6 +403,12 @@
 			"description": "You can still create new agents using the button above."
 		}
 	},
+	"globalTasks": {
+		"header": {
+			"title": "全局任务",
+			"description": "在您可访问的所有项目中搜索并筛选任务。"
+		}
+	},
 	"settings": {
 		"title": "工作区设置",
 		"description": "此工作区的品牌与登录选项。",

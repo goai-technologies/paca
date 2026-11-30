@@ -11,9 +11,10 @@ export async function listWorkspaceTagSuggestions(
 	projectId: string,
 ): Promise<string[]> {
 	try {
-		const { data } = await apiClient.instance.get<
-			SuccessEnvelope<{ items: string[] }>
-		>("/tags");
+		const { data } =
+			await apiClient.instance.get<SuccessEnvelope<{ items: string[] }>>(
+				"/tags",
+			);
 		const items = data.data?.items ?? [];
 		const byLower = new Map<string, string>();
 		for (const tag of items) {
