@@ -31,8 +31,7 @@
 		"settings": "Paramètres",
 		"changelog": "Nouveautés",
 		"activity": "Activité",
-		"serviceAccounts": "Comptes de service",
-		"globalTasks": "Tâches globales"
+		"serviceAccounts": "Comptes de service"
 	},
 	"projectSwitcher": {
 		"projects": "Projets",

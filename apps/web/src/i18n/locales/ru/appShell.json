@@ -31,8 +31,7 @@
 		"settings": "Настройки",
 		"changelog": "Что нового",
 		"activity": "Активность",
-		"serviceAccounts": "Сервисные аккаунты",
-		"globalTasks": "Глобальные задачи"
+		"serviceAccounts": "Сервисные аккаунты"
 	},
 	"projectSwitcher": {
 		"projects": "Проекты",
