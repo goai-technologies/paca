@@ -97,6 +97,7 @@ var openRouteGroups = []struct {
 			"GET /api/v1/projects",
 			"GET /api/v1/projects/workspace-stats",
 			"GET /api/v1/tasks/search",
+			"GET /api/v1/tags",
 			"GET /api/v1/port-forwards/resolve",
 			"GET /api/v1/projects/{projectId}/members/me/permissions",
 			"POST /api/v1/projects/{projectId}/members/me/permissions/check",
